@@ -1,0 +1,18 @@
+# Hi, I'm Youssef
+
+First-year Computers and Information Technology student at Innovation University, Egypt.
+I build small IoT devices that sense something and act on it.
+
+## Featured project
+**Weather Sensor**: an ESP32-CAM cover that opens for rain or heat, logs the reason,
+and is controlled from a mobile app (Blynk IoT + MIT App Inventor).
+
+## Tools
+C++ (Arduino), ESP32, Blynk IoT, MIT App Inventor
+
+## Certificate
+Computer Hardware Basics, Cisco Networking Academy (2026)
+
+## Contact
+- Portfolio: https://youssef-iot.github.io
+- LinkedIn: https://www.linkedin.com/in/youssef-mahmoud-4a610a437
