@@ -310,7 +310,7 @@
 
         <h3>What I built</h3>
         <ul>
-          <li>Firmware in C++ (Arduino) for the ESP32-CAM: reads the sensors, decides, and moves the servo.</li>
+          <li>Firmware in C++ (Arduino) for the ESP32 DevKit V1: reads the sensors, decides, and moves the servo.</li>
           <li>Wi-Fi connection to Blynk IoT for live temperature, rain status, cover status and remote control.</li>
           <li>Event history in Blynk with the time and reason for every open and close.</li>
           <li>Mobile control through Blynk, plus a custom app made with MIT App Inventor.</li>
@@ -318,23 +318,23 @@
 
         <h3>Hardware</h3>
         <ul class="parts">
-          <li>ESP32-CAM (AI Thinker)</li>
+          <li>ESP32 DevKit V1 microcontroller</li>
           <li>DHT22 temperature and humidity sensor</li>
-          <li>Raindrop sensor module</li>
-          <li>SG90 servo motor</li>
+          <li>FC-37 raindrop sensor with control module</li>
+          <li>MG90S metal-gear servo motor</li>
           <li>5V 2A power adapter and DC jack</li>
-          <li>USB-to-TTL converter for uploading code</li>
+          <li>470–1000 µF capacitor to steady the servo power</li>
           <li>Breadboard and jumper wires</li>
         </ul>
 
         <h3>Wiring</h3>
         <div class="tbl">
           <table>
-            <thead><tr><th>Part</th><th>ESP32-CAM pin</th></tr></thead>
+            <thead><tr><th>Part</th><th>ESP32 DevKit pin</th></tr></thead>
             <tbody>
-              <tr><td>DHT22 data</td><td>GPIO 13</td></tr>
-              <tr><td>Servo signal</td><td>GPIO 14</td></tr>
-              <tr><td>Rain sensor digital output</td><td>GPIO 15</td></tr>
+              <tr><td>DHT22 data</td><td>D13 (GPIO 13)</td></tr>
+              <tr><td>Servo signal</td><td>D14 (GPIO 14)</td></tr>
+              <tr><td>Rain sensor digital output</td><td>D15 (GPIO 15)</td></tr>
             </tbody>
           </table>
         </div>
@@ -346,7 +346,7 @@
           <li><b>Power:</b> a shared ground and the right voltage for each part, with the servo powered from the adapter and not from the USB converter.</li>
         </ul>
 
-        <p><a href="https://github.com/nasaegypt8-dot" target="_blank" rel="noopener">See the code on GitHub</a></p>
+        <p><a href="https://github.com/youssef-iot" target="_blank" rel="noopener">See the code on GitHub</a></p>
       </div>
     </div>
   </section>
@@ -419,7 +419,7 @@
         <ul class="contact-links">
           <li><span>Email</span><a href="mailto:nasaegypt8@gmail.com">nasaegypt8@gmail.com</a></li>
           <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/youssef-mahmoud-4a610a437" target="_blank" rel="noopener">youssef-mahmoud-4a610a437</a></li>
-          <li><span>GitHub</span><a href="https://github.com/nasaegypt8-dot" target="_blank" rel="noopener">nasaegypt8-dot</a></li>
+          <li><span>GitHub</span><a href="https://github.com/youssef-iot" target="_blank" rel="noopener">youssef-iot</a></li>
         </ul>
       </div>
     </div>
